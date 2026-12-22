@@ -3,4 +3,3 @@
 merge_queue:
   max_parallel_checks: 1
   reset_on_external_merge: always
-  mode: serial
